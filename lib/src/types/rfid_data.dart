@@ -26,7 +26,7 @@ class RfidData {
   RfidData.fromJson(Map<String, dynamic> json) {
     data = json['data'];
     type = json['type'];
-    rssi = json['rssi'] ?? 0; // default to 0 if not provided
+    rssi = json['rssi'] ?? 0;
   }
 
   /// Converts the [RfidData] instance to a JSON object.
